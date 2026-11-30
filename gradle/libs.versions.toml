@@ -1,5 +1,5 @@
 [versions]
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 [libraries]
 detekt-api = { module = "dev.detekt:detekt-api", version.ref = "detekt" }
